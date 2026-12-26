@@ -1,0 +1,10 @@
+private/
+__pycache__/
+.ipynb_checkpoints/
+.env
+*.pdf
+*.zip
+data/*
+!data/data_dictionary.csv
+results/test_predictions.csv
+results/split_assignments.csv
