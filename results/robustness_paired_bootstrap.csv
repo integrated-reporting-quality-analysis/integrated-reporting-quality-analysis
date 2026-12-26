@@ -1,0 +1,5 @@
+comparison,metric,ci_low,ci_high,valid_bootstrap_replicates,method
+Numeric text-only logistic minus sector-only,macro_f1,-0.06741057685228295,0.18547968234005444,2000,conditional paired group bootstrap of saved OOF predictions; no refitting
+Numeric text-only logistic minus sector-only,roc_auc,-0.03640317906073685,0.2194550931682855,2000,conditional paired group bootstrap of saved OOF predictions; no refitting
+Sector + numeric text logistic minus sector-only,macro_f1,-0.060965747725041076,0.16917347612416672,2000,conditional paired group bootstrap of saved OOF predictions; no refitting
+Sector + numeric text logistic minus sector-only,roc_auc,-0.019871472952772494,0.20179528368795657,2000,conditional paired group bootstrap of saved OOF predictions; no refitting

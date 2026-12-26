@@ -1,0 +1,26 @@
+{
+  "status": "post-hoc exploratory follow-up; not new independent holdout",
+  "records": 204,
+  "groups": 76,
+  "features": 23,
+  "outer_seeds": [
+    101,
+    202,
+    303,
+    404,
+    505
+  ],
+  "outer_folds": 5,
+  "inner_folds": 4,
+  "C_grid": [
+    0.01,
+    0.1,
+    1.0,
+    10.0
+  ],
+  "sklearn": "1.8.0",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "bootstrap_repeats": 2000,
+  "raw_TFIDF_refit": false
+}
