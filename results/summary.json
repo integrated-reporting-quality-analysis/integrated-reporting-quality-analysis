@@ -1,0 +1,29 @@
+{
+  "records": 204,
+  "company_groups": 78,
+  "split_groups": 76,
+  "train_records": 160,
+  "test_records": 44,
+  "train_groups": 62,
+  "test_groups": 14,
+  "train_label_counts": {
+    "1": 92,
+    "0": 68
+  },
+  "test_label_counts": {
+    "1": 25,
+    "0": 19
+  },
+  "selected_model": "TF-IDF logistic",
+  "selection_metric": "4-fold grouped CV macro-F1",
+  "selected_test_macro_f1": 0.616557734204793,
+  "selected_test_roc_auc": 0.7410526315789474,
+  "selected_test_accuracy": 0.6363636363636364,
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "xgboost": "3.5.0"
+  }
+}
