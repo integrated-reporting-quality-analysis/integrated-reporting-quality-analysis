@@ -1,0 +1,12 @@
+
+
+EY (2022) Excellence in Integrated Reporting 2022. Available at: https://assets.ey.com/content/dam/ey-sites/ey-com/en_za/topics/assurance/ey-com-2022-ey-excellence-in-integrated-reporting-report.pdf (Accessed: 25 December 2026).
+EY (2023) Excellence in Integrated Reporting 2023. Available at: https://assets.ey.com/content/dam/ey-sites/ey-com/en_za/topics/assurance/excellence-in-integrated-reporting-content/ey-com-en-za-ey-excellence-in-integrated-reporting-2023.pdf (Accessed: 25 December 2026).
+EY (2024) Excellence in Integrated Reporting 2024. Available at: https://www.ey.com/content/dam/ey-unified-site/ey-com/en-za/insights/tax/images/ey-eir-2024-brochure-final.pdf (Accessed: 25 December 2026).
+EY (2025) Excellence in Integrated Reporting 2025. Available at: https://www.ey.com/content/dam/ey-unified-site/ey-com/en-za/services/assurance/documents/ey-excellence-in-integrated-report-2025.pdf (Accessed: 25 December 2026).
+EY (2024) Excellence in Integrated Reporting. Available at: https://www.ey.com/en_za/services/assurance/excellence-in-integrated-reporting-2024 (Accessed: 25 December 2026).
+Loughran, T. and McDonald, B. (2011) 'When is a liability not a liability? Textual analysis, dictionaries, and 10-Ks', Journal of Finance, 66(1), pp. 35–65. https://doi.org/10.1111/j.1540-6261.2010.01625.x.
+University of Notre Dame (2026) Loughran–McDonald Master Dictionary w/ Sentiment Word Lists (March 2026 update). Available at: https://sraf.nd.edu/loughranmcdonald-master-dictionary/ (Accessed: 25 December 2026).
+Chen, T. and Guestrin, C. (2016) 'XGBoost: A scalable tree boosting system', in Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining, pp. 785–794. https://doi.org/10.1145/2939672.2939785.
+Breiman, L. (2001) 'Random forests', Machine Learning, 45, pp. 5–32. https://doi.org/10.1023/A:1010933404324.
+Scikit-learn (n.d.) StratifiedGroupKFold, version 1.8 documentation. Available at: https://scikit-learn.org/1.8/modules/generated/sklearn.model_selection.StratifiedGroupKFold.html (Accessed: 25 December 2026).
